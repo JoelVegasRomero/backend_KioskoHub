@@ -1,0 +1,19 @@
+========================================
+        EL RINCÓN DE LA VECINA
+        Tu Tienda de Confianza
+========================================
+Ticket de Compra: #3
+Fecha: 20/5/2026, 19:25:24
+Cliente: Joel
+Email: j.vegasromero.2004@gmail.com
+Teléfono: 656722404
+----------------------------------------
+Cant  Producto            Precio   Total
+----------------------------------------
+  1  Miguel                1.00€    1.00€
+----------------------------------------
+TOTAL:                     1.00€
+========================================
+¡Gracias por tu compra en el barrio!
+Cualquier duda, consúltale a la vecina.
+========================================

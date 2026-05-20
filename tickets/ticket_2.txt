@@ -1,0 +1,19 @@
+========================================
+        EL RINCÓN DE LA VECINA
+        Tu Tienda de Confianza
+========================================
+Ticket de Compra: #2
+Fecha: 20/5/2026, 19:24:02
+Cliente: Vecino de Prueba
+Email: vecino@prueba.com
+Teléfono: 654321098
+----------------------------------------
+Cant  Producto            Precio   Total
+----------------------------------------
+  2  Zumo de Naranja Na    2.20€    4.40€
+----------------------------------------
+TOTAL:                     4.40€
+========================================
+¡Gracias por tu compra en el barrio!
+Cualquier duda, consúltale a la vecina.
+========================================
